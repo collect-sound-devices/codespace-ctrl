@@ -127,7 +127,7 @@ shows state, Codespace name, display name, and a short operation message.
 Install dependencies:
 
 ```bash
-npm install
+npm ci
 ```
 
 Create `.env.local`:
